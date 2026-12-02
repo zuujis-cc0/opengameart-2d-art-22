@@ -1,0 +1,701 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spriter_data scml_version="1.0" generator="BrashMonkey Spriter" generator_version="r4.1">
+    <folder id="0">
+        <file id="0" name="TORSO.png" width="211" height="337" pivot_x="0.50237" pivot_y="0.032641"/>
+        <file id="1" name="HEAD.png" width="576" height="620" pivot_x="0.550347" pivot_y="0.045161"/>
+        <file id="2" name="ARM.png" width="76" height="136" pivot_x="0.460526" pivot_y="1"/>
+        <file id="3" name="BACKARM.png" width="76" height="136" pivot_x="0.434211" pivot_y="0.977941"/>
+        <file id="4" name="BACKHAND.png" width="92" height="90" pivot_x="0.347826" pivot_y="0.777778"/>
+        <file id="5" name="HAND.png" width="91" height="91" pivot_x="0.373626" pivot_y="0.813187"/>
+        <file id="6" name="FOOT.png" width="111" height="64" pivot_x="0.252252" pivot_y="0.9375"/>
+        <file id="7" name="BACKFOOT.png" width="111" height="64" pivot_x="0.252252" pivot_y="0.984375"/>
+    </folder>
+    <entity id="0" name="entity_000">
+        <obj_info name="bone_000" type="bone" w="250.016" h="10"/>
+        <obj_info name="bone_001" type="bone" w="76.6652" h="10"/>
+        <obj_info name="bone_002" type="bone" w="76.1979" h="10"/>
+        <obj_info name="bone_003" type="bone" w="86.7791" h="10"/>
+        <obj_info name="bone_004" type="bone" w="59.1435" h="10"/>
+        <obj_info name="bone_005" type="bone" w="107.609" h="10"/>
+        <obj_info name="bone_006" type="bone" w="74.5736" h="10"/>
+        <obj_info name="bone_007" type="bone" w="305.253" h="10"/>
+        <animation id="0" name="Walking" length="1200" interval="100">
+            <mainline>
+                <key id="0">
+                    <bone_ref id="0" timeline="8" key="0"/>
+                    <bone_ref id="1" parent="0" timeline="9" key="0"/>
+                    <bone_ref id="2" parent="0" timeline="10" key="0"/>
+                    <bone_ref id="3" parent="0" timeline="11" key="0"/>
+                    <bone_ref id="4" parent="3" timeline="12" key="0"/>
+                    <bone_ref id="5" parent="0" timeline="13" key="0"/>
+                    <bone_ref id="6" parent="5" timeline="14" key="0"/>
+                    <bone_ref id="7" parent="0" timeline="15" key="0"/>
+                    <object_ref id="0" parent="1" timeline="4" key="0" z_index="0"/>
+                    <object_ref id="1" parent="3" timeline="6" key="0" z_index="1"/>
+                    <object_ref id="2" parent="4" timeline="5" key="0" z_index="2"/>
+                    <object_ref id="3" parent="0" timeline="0" key="0" z_index="3"/>
+                    <object_ref id="4" parent="7" timeline="1" key="0" z_index="4"/>
+                    <object_ref id="5" parent="5" timeline="7" key="0" z_index="5"/>
+                    <object_ref id="6" parent="6" timeline="2" key="0" z_index="6"/>
+                    <object_ref id="7" parent="2" timeline="3" key="0" z_index="7"/>
+                </key>
+                <key id="1" time="300">
+                    <bone_ref id="0" timeline="8" key="1"/>
+                    <bone_ref id="1" parent="0" timeline="9" key="1"/>
+                    <bone_ref id="2" parent="0" timeline="10" key="1"/>
+                    <bone_ref id="3" parent="0" timeline="11" key="1"/>
+                    <bone_ref id="4" parent="3" timeline="12" key="1"/>
+                    <bone_ref id="5" parent="0" timeline="13" key="1"/>
+                    <bone_ref id="6" parent="5" timeline="14" key="1"/>
+                    <bone_ref id="7" parent="0" timeline="15" key="1"/>
+                    <object_ref id="0" parent="1" timeline="4" key="1" z_index="0"/>
+                    <object_ref id="1" parent="3" timeline="6" key="1" z_index="1"/>
+                    <object_ref id="2" parent="4" timeline="5" key="1" z_index="2"/>
+                    <object_ref id="3" parent="0" timeline="0" key="1" z_index="3"/>
+                    <object_ref id="4" parent="7" timeline="1" key="1" z_index="4"/>
+                    <object_ref id="5" parent="5" timeline="7" key="1" z_index="5"/>
+                    <object_ref id="6" parent="6" timeline="2" key="1" z_index="6"/>
+                    <object_ref id="7" parent="2" timeline="3" key="1" z_index="7"/>
+                </key>
+                <key id="2" time="600">
+                    <bone_ref id="0" timeline="8" key="2"/>
+                    <bone_ref id="1" parent="0" timeline="9" key="2"/>
+                    <bone_ref id="2" parent="0" timeline="10" key="2"/>
+                    <bone_ref id="3" parent="0" timeline="11" key="2"/>
+                    <bone_ref id="4" parent="3" timeline="12" key="2"/>
+                    <bone_ref id="5" parent="0" timeline="13" key="2"/>
+                    <bone_ref id="6" parent="5" timeline="14" key="2"/>
+                    <bone_ref id="7" parent="0" timeline="15" key="2"/>
+                    <object_ref id="0" parent="1" timeline="4" key="2" z_index="0"/>
+                    <object_ref id="1" parent="3" timeline="6" key="2" z_index="1"/>
+                    <object_ref id="2" parent="4" timeline="5" key="2" z_index="2"/>
+                    <object_ref id="3" parent="0" timeline="0" key="2" z_index="3"/>
+                    <object_ref id="4" parent="7" timeline="1" key="2" z_index="4"/>
+                    <object_ref id="5" parent="5" timeline="7" key="2" z_index="5"/>
+                    <object_ref id="6" parent="6" timeline="2" key="2" z_index="6"/>
+                    <object_ref id="7" parent="2" timeline="3" key="2" z_index="7"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="TORSO_000">
+                <key id="0" spin="0">
+                    <object folder="0" file="0" x="258.848402" y="-22.757698" angle="90.65478"/>
+                </key>
+                <key id="1" time="300" spin="0">
+                    <object folder="0" file="0" x="258.848402" y="-22.757698" angle="90.65478"/>
+                </key>
+                <key id="2" time="600" spin="0">
+                    <object folder="0" file="0" x="258.848402" y="-22.757698" angle="90.65478"/>
+                </key>
+            </timeline>
+            <timeline id="1" name="HEAD_000">
+                <key id="0" spin="0">
+                    <object folder="0" file="1" x="-2.279806" y="-25.652832" angle="284.361415"/>
+                </key>
+                <key id="1" time="300" spin="0">
+                    <object folder="0" file="1" x="-2.279806" y="-25.652832" angle="284.361415"/>
+                </key>
+                <key id="2" time="600" spin="0">
+                    <object folder="0" file="1" x="-2.279806" y="-25.652832" angle="284.361415"/>
+                </key>
+            </timeline>
+            <timeline id="2" name="HAND_000">
+                <key id="0" spin="0">
+                    <object folder="0" file="5" x="0.492596" y="1.340957" angle="63.283056"/>
+                </key>
+                <key id="1" time="300" spin="0">
+                    <object folder="0" file="5" x="0.492596" y="1.340957" angle="63.283056"/>
+                </key>
+                <key id="2" time="600" spin="0">
+                    <object folder="0" file="5" x="0.492596" y="1.340957" angle="63.283056"/>
+                </key>
+            </timeline>
+            <timeline id="3" name="FOOT_000">
+                <key id="0" spin="0">
+                    <object folder="0" file="6" x="-8.871895" y="7.750161" angle="34.824489"/>
+                </key>
+                <key id="1" time="300" spin="0">
+                    <object folder="0" file="6" x="-8.871895" y="7.750161" angle="34.824489"/>
+                </key>
+                <key id="2" time="600" spin="0">
+                    <object folder="0" file="6" x="-8.871895" y="7.750161" angle="34.824489"/>
+                </key>
+            </timeline>
+            <timeline id="4" name="BACKFOOT_000">
+                <key id="0" spin="0">
+                    <object folder="0" file="7" x="-15.333038" y="11.499778" angle="29.167613"/>
+                </key>
+                <key id="1" time="300" spin="0">
+                    <object folder="0" file="7" x="-15.333038" y="11.499778" angle="29.167613"/>
+                </key>
+                <key id="2" time="600" spin="0">
+                    <object folder="0" file="7" x="-15.333038" y="11.499778" angle="29.167613"/>
+                </key>
+            </timeline>
+            <timeline id="5" name="BACKHAND_000">
+                <key id="0" spin="0">
+                    <object folder="0" file="4" x="1.690802" y="-4.865368" angle="69.073507"/>
+                </key>
+                <key id="1" time="300" spin="0">
+                    <object folder="0" file="4" x="1.690802" y="-4.865368" angle="69.073507"/>
+                </key>
+                <key id="2" time="600" spin="0">
+                    <object folder="0" file="4" x="1.690802" y="-4.865368" angle="69.073507"/>
+                </key>
+            </timeline>
+            <timeline id="6" name="BACKARM_000">
+                <key id="0" spin="0">
+                    <object folder="0" file="3" x="-3.104293" y="-4.797544" angle="84.006002"/>
+                </key>
+                <key id="1" time="300" spin="0">
+                    <object folder="0" file="3" x="-3.104293" y="-4.797544" angle="84.006002"/>
+                </key>
+                <key id="2" time="600" spin="0">
+                    <object folder="0" file="3" x="-3.104293" y="-4.797544" angle="84.006002"/>
+                </key>
+            </timeline>
+            <timeline id="7" name="ARM_000">
+                <key id="0" spin="0">
+                    <object folder="0" file="2" x="-6.846435" y="3.508561" angle="84.667841"/>
+                </key>
+                <key id="1" time="300" spin="0">
+                    <object folder="0" file="2" x="-6.846435" y="3.508561" angle="84.667841"/>
+                </key>
+                <key id="2" time="600" spin="0">
+                    <object folder="0" file="2" x="-6.846435" y="3.508561" angle="84.667841"/>
+                </key>
+            </timeline>
+            <timeline id="8" obj="0" name="bone_000" object_type="bone">
+                <key id="0" spin="0">
+                    <bone angle="269.34522"/>
+                </key>
+                <key id="1" time="300" spin="0">
+                    <bone y="8" angle="269.34522"/>
+                </key>
+                <key id="2" time="600" spin="0">
+                    <bone angle="269.34522"/>
+                </key>
+            </timeline>
+            <timeline id="9" obj="1" name="bone_001" object_type="bone">
+                <key id="0" spin="-1">
+                    <bone x="265.823797" y="49.231479" angle="86.553238"/>
+                </key>
+                <key id="1" time="300" spin="-1">
+                    <bone x="259.211134" y="-10.222972" angle="61.383335"/>
+                </key>
+                <key id="2" time="600">
+                    <bone x="252.59847" y="-69.677423" angle="36.213433"/>
+                </key>
+            </timeline>
+            <timeline id="10" obj="2" name="bone_002" object_type="bone">
+                <key id="0">
+                    <bone x="254.167756" y="-81.981721" angle="39.63125"/>
+                </key>
+                <key id="1" time="300">
+                    <bone x="253.441613" y="-18.444204" angle="67.363652"/>
+                </key>
+                <key id="2" time="600" spin="-1">
+                    <bone x="259.036485" y="38.915146" angle="84.983494"/>
+                </key>
+            </timeline>
+            <timeline id="11" obj="3" name="bone_003" object_type="bone">
+                <key id="0">
+                    <bone x="22.584239" y="24.009657" angle="290.428832"/>
+                </key>
+                <key id="1" time="300">
+                    <bone x="22.584239" y="24.009657" angle="359.072622"/>
+                </key>
+                <key id="2" time="600" spin="-1">
+                    <bone x="22.584239" y="24.009657" angle="67.716412"/>
+                </key>
+            </timeline>
+            <timeline id="12" obj="4" name="bone_004" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="95.10425" y="-0.282208" angle="2.31235"/>
+                </key>
+                <key id="1" time="300" spin="0">
+                    <bone x="95.10425" y="-0.282208" angle="2.31235"/>
+                </key>
+                <key id="2" time="600" spin="0">
+                    <bone x="95.10425" y="-0.282208" angle="2.31235"/>
+                </key>
+            </timeline>
+            <timeline id="13" obj="5" name="bone_005" object_type="bone">
+                <key id="0" spin="-1">
+                    <bone x="16.382604" y="-58.388024" angle="48.389217"/>
+                </key>
+                <key id="1" time="300" spin="-1">
+                    <bone x="16.382604" y="-58.388024" angle="351.098341"/>
+                </key>
+                <key id="2" time="600">
+                    <bone x="16.382604" y="-58.388024" angle="293.807465"/>
+                </key>
+            </timeline>
+            <timeline id="14" obj="6" name="bone_006" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="112.141193" y="2.44651" angle="14.838495"/>
+                </key>
+                <key id="1" time="300" spin="0">
+                    <bone x="112.141193" y="2.44651" angle="14.838495"/>
+                </key>
+                <key id="2" time="600" spin="0">
+                    <bone x="112.141193" y="2.44651" angle="14.838495"/>
+                </key>
+            </timeline>
+            <timeline id="15" obj="7" name="bone_007" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="-19.917067" y="-7.370947" angle="166.094505"/>
+                </key>
+                <key id="1" time="300" spin="0">
+                    <bone x="-19.917067" y="-7.370947" angle="166.094505"/>
+                </key>
+                <key id="2" time="600" spin="0">
+                    <bone x="-19.917067" y="-7.370947" angle="166.094505"/>
+                </key>
+            </timeline>
+        </animation>
+        <animation id="1" name="Idle" length="1200" interval="100">
+            <mainline>
+                <key id="0">
+                    <bone_ref id="0" timeline="0" key="0"/>
+                    <bone_ref id="1" parent="0" timeline="1" key="0"/>
+                    <bone_ref id="2" parent="0" timeline="2" key="0"/>
+                    <bone_ref id="3" parent="0" timeline="3" key="0"/>
+                    <bone_ref id="4" parent="3" timeline="4" key="0"/>
+                    <bone_ref id="5" parent="0" timeline="5" key="0"/>
+                    <bone_ref id="6" parent="5" timeline="6" key="0"/>
+                    <bone_ref id="7" parent="0" timeline="7" key="0"/>
+                    <object_ref id="0" parent="1" timeline="8" key="0" z_index="0"/>
+                    <object_ref id="1" parent="3" timeline="9" key="0" z_index="1"/>
+                    <object_ref id="2" parent="4" timeline="10" key="0" z_index="2"/>
+                    <object_ref id="3" parent="0" timeline="11" key="0" z_index="3"/>
+                    <object_ref id="4" parent="7" timeline="12" key="0" z_index="4"/>
+                    <object_ref id="5" parent="5" timeline="13" key="0" z_index="5"/>
+                    <object_ref id="6" parent="6" timeline="14" key="0" z_index="6"/>
+                    <object_ref id="7" parent="2" timeline="15" key="0" z_index="7"/>
+                </key>
+                <key id="1" time="600">
+                    <bone_ref id="0" timeline="0" key="1"/>
+                    <bone_ref id="1" parent="0" timeline="1" key="1"/>
+                    <bone_ref id="2" parent="0" timeline="2" key="1"/>
+                    <bone_ref id="3" parent="0" timeline="3" key="1"/>
+                    <bone_ref id="4" parent="3" timeline="4" key="1"/>
+                    <bone_ref id="5" parent="0" timeline="5" key="1"/>
+                    <bone_ref id="6" parent="5" timeline="6" key="1"/>
+                    <bone_ref id="7" parent="0" timeline="7" key="1"/>
+                    <object_ref id="0" parent="1" timeline="8" key="0" z_index="0"/>
+                    <object_ref id="1" parent="3" timeline="9" key="0" z_index="1"/>
+                    <object_ref id="2" parent="4" timeline="10" key="0" z_index="2"/>
+                    <object_ref id="3" parent="0" timeline="11" key="0" z_index="3"/>
+                    <object_ref id="4" parent="7" timeline="12" key="0" z_index="4"/>
+                    <object_ref id="5" parent="5" timeline="13" key="0" z_index="5"/>
+                    <object_ref id="6" parent="6" timeline="14" key="0" z_index="6"/>
+                    <object_ref id="7" parent="2" timeline="15" key="0" z_index="7"/>
+                </key>
+            </mainline>
+            <timeline id="0" obj="0" name="bone_000" object_type="bone">
+                <key id="0" spin="0">
+                    <bone y="8" angle="269.34522"/>
+                </key>
+                <key id="1" time="600" spin="0">
+                    <bone x="-2.222222" y="-0.888889" angle="269.34522"/>
+                </key>
+            </timeline>
+            <timeline id="1" obj="1" name="bone_001" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="259.211134" y="-10.222972" angle="64.009935"/>
+                </key>
+                <key id="1" time="600" spin="0">
+                    <bone x="259.211134" y="-10.222972" angle="64.009935"/>
+                </key>
+            </timeline>
+            <timeline id="2" obj="2" name="bone_002" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="264.85674" y="-44.982154" angle="66.36173"/>
+                </key>
+                <key id="1" time="600" spin="0">
+                    <bone x="264.85674" y="-44.982154" angle="66.36173"/>
+                </key>
+            </timeline>
+            <timeline id="3" obj="3" name="bone_003" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="22.584239" y="24.009657" angle="359.072622"/>
+                </key>
+                <key id="1" time="600" spin="0">
+                    <bone x="22.584239" y="24.009657" angle="359.072622"/>
+                </key>
+            </timeline>
+            <timeline id="4" obj="4" name="bone_004" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="95.10425" y="-0.282208" angle="2.31235"/>
+                </key>
+                <key id="1" time="600" spin="0">
+                    <bone x="95.10425" y="-0.282208" angle="2.31235"/>
+                </key>
+            </timeline>
+            <timeline id="5" obj="5" name="bone_005" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="22.794884" y="-36.091067" angle="351.098341"/>
+                </key>
+                <key id="1" time="600" spin="0">
+                    <bone x="5.018267" y="-36.294229" angle="351.098341"/>
+                </key>
+            </timeline>
+            <timeline id="6" obj="6" name="bone_006" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="112.141193" y="2.44651" angle="14.838495"/>
+                </key>
+                <key id="1" time="600" spin="0">
+                    <bone x="112.141193" y="2.44651" angle="14.838495"/>
+                </key>
+            </timeline>
+            <timeline id="7" obj="7" name="bone_007" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="-19.917067" y="-7.370947" angle="166.094505"/>
+                </key>
+                <key id="1" time="600" spin="0">
+                    <bone x="-11.028759" y="-7.269366" angle="166.094505"/>
+                </key>
+            </timeline>
+            <timeline id="8" name="BACKFOOT_000">
+                <key id="0" spin="0">
+                    <object folder="0" file="7" x="-15.333038" y="11.499778" angle="29.167613"/>
+                </key>
+            </timeline>
+            <timeline id="9" name="BACKARM_000">
+                <key id="0" spin="0">
+                    <object folder="0" file="3" x="-3.104293" y="-4.797544" angle="84.006002"/>
+                </key>
+            </timeline>
+            <timeline id="10" name="BACKHAND_000">
+                <key id="0" spin="0">
+                    <object folder="0" file="4" x="1.690802" y="-4.865368" angle="69.073507"/>
+                </key>
+            </timeline>
+            <timeline id="11" name="TORSO_000">
+                <key id="0" spin="0">
+                    <object folder="0" file="0" x="258.848402" y="-22.757698" angle="90.65478"/>
+                </key>
+            </timeline>
+            <timeline id="12" name="HEAD_000">
+                <key id="0" spin="0">
+                    <object folder="0" file="1" x="-2.279806" y="-25.652832" angle="284.361415"/>
+                </key>
+            </timeline>
+            <timeline id="13" name="ARM_000">
+                <key id="0" spin="0">
+                    <object folder="0" file="2" x="-6.846435" y="3.508561" angle="84.667841"/>
+                </key>
+            </timeline>
+            <timeline id="14" name="HAND_000">
+                <key id="0" spin="0">
+                    <object folder="0" file="5" x="0.492596" y="1.340957" angle="63.283056"/>
+                </key>
+            </timeline>
+            <timeline id="15" name="FOOT_000">
+                <key id="0" spin="0">
+                    <object folder="0" file="6" x="-27.100959" y="-0.477915" angle="34.824489"/>
+                </key>
+            </timeline>
+        </animation>
+        <animation id="2" name="Jump" length="1200" interval="100">
+            <mainline>
+                <key id="0">
+                    <bone_ref id="0" timeline="0" key="0"/>
+                    <bone_ref id="1" parent="0" timeline="1" key="0"/>
+                    <bone_ref id="2" parent="0" timeline="2" key="0"/>
+                    <bone_ref id="3" parent="0" timeline="3" key="0"/>
+                    <bone_ref id="4" parent="3" timeline="4" key="0"/>
+                    <bone_ref id="5" parent="0" timeline="5" key="0"/>
+                    <bone_ref id="6" parent="5" timeline="6" key="0"/>
+                    <bone_ref id="7" parent="0" timeline="7" key="0"/>
+                    <object_ref id="0" parent="1" timeline="8" key="0" z_index="0"/>
+                    <object_ref id="1" parent="3" timeline="9" key="0" z_index="1"/>
+                    <object_ref id="2" parent="4" timeline="10" key="0" z_index="2"/>
+                    <object_ref id="3" parent="0" timeline="11" key="0" z_index="3"/>
+                    <object_ref id="4" parent="7" timeline="12" key="0" z_index="4"/>
+                    <object_ref id="5" parent="5" timeline="13" key="0" z_index="5"/>
+                    <object_ref id="6" parent="6" timeline="14" key="0" z_index="6"/>
+                    <object_ref id="7" parent="2" timeline="15" key="0" z_index="7"/>
+                </key>
+                <key id="1" time="533">
+                    <bone_ref id="0" timeline="0" key="1"/>
+                    <bone_ref id="1" parent="0" timeline="1" key="1"/>
+                    <bone_ref id="2" parent="0" timeline="2" key="1"/>
+                    <bone_ref id="3" parent="0" timeline="3" key="1"/>
+                    <bone_ref id="4" parent="3" timeline="4" key="1"/>
+                    <bone_ref id="5" parent="0" timeline="5" key="1"/>
+                    <bone_ref id="6" parent="5" timeline="6" key="1"/>
+                    <bone_ref id="7" parent="0" timeline="7" key="1"/>
+                    <object_ref id="0" parent="1" timeline="8" key="1" z_index="0"/>
+                    <object_ref id="1" parent="3" timeline="9" key="1" z_index="1"/>
+                    <object_ref id="2" parent="4" timeline="10" key="1" z_index="2"/>
+                    <object_ref id="3" parent="0" timeline="11" key="1" z_index="3"/>
+                    <object_ref id="4" parent="7" timeline="12" key="1" z_index="4"/>
+                    <object_ref id="5" parent="5" timeline="13" key="1" z_index="5"/>
+                    <object_ref id="6" parent="6" timeline="14" key="1" z_index="6"/>
+                    <object_ref id="7" parent="2" timeline="15" key="1" z_index="7"/>
+                </key>
+                <key id="2" time="749">
+                    <bone_ref id="0" timeline="0" key="2"/>
+                    <bone_ref id="1" parent="0" timeline="1" key="2"/>
+                    <bone_ref id="2" parent="0" timeline="2" key="2"/>
+                    <bone_ref id="3" parent="0" timeline="3" key="2"/>
+                    <bone_ref id="4" parent="3" timeline="4" key="2"/>
+                    <bone_ref id="5" parent="0" timeline="5" key="2"/>
+                    <bone_ref id="6" parent="5" timeline="6" key="2"/>
+                    <bone_ref id="7" parent="0" timeline="7" key="2"/>
+                    <object_ref id="0" parent="1" timeline="8" key="2" z_index="0"/>
+                    <object_ref id="1" parent="3" timeline="9" key="2" z_index="1"/>
+                    <object_ref id="2" parent="4" timeline="10" key="2" z_index="2"/>
+                    <object_ref id="3" parent="0" timeline="11" key="2" z_index="3"/>
+                    <object_ref id="4" parent="7" timeline="12" key="2" z_index="4"/>
+                    <object_ref id="5" parent="5" timeline="13" key="2" z_index="5"/>
+                    <object_ref id="6" parent="6" timeline="14" key="2" z_index="6"/>
+                    <object_ref id="7" parent="2" timeline="15" key="2" z_index="7"/>
+                </key>
+                <key id="3" time="1000">
+                    <bone_ref id="0" timeline="0" key="3"/>
+                    <bone_ref id="1" parent="0" timeline="1" key="3"/>
+                    <bone_ref id="2" parent="0" timeline="2" key="3"/>
+                    <bone_ref id="3" parent="0" timeline="3" key="3"/>
+                    <bone_ref id="4" parent="3" timeline="4" key="3"/>
+                    <bone_ref id="5" parent="0" timeline="5" key="3"/>
+                    <bone_ref id="6" parent="5" timeline="6" key="3"/>
+                    <bone_ref id="7" parent="0" timeline="7" key="3"/>
+                    <object_ref id="0" parent="1" timeline="8" key="3" z_index="0"/>
+                    <object_ref id="1" parent="3" timeline="9" key="3" z_index="1"/>
+                    <object_ref id="2" parent="4" timeline="10" key="3" z_index="2"/>
+                    <object_ref id="3" parent="0" timeline="11" key="3" z_index="3"/>
+                    <object_ref id="4" parent="7" timeline="12" key="3" z_index="4"/>
+                    <object_ref id="5" parent="5" timeline="13" key="3" z_index="5"/>
+                    <object_ref id="6" parent="6" timeline="14" key="3" z_index="6"/>
+                    <object_ref id="7" parent="2" timeline="15" key="3" z_index="7"/>
+                </key>
+            </mainline>
+            <timeline id="0" obj="0" name="bone_000" object_type="bone">
+                <key id="0" spin="0">
+                    <bone y="8" angle="269.34522"/>
+                </key>
+                <key id="1" time="533" spin="0">
+                    <bone x="4.444444" y="-9.777778" angle="269.34522"/>
+                </key>
+                <key id="2" time="749" spin="0">
+                    <bone x="39.259259" y="79.851852" angle="269.34522"/>
+                </key>
+                <key id="3" time="1000" spin="0">
+                    <bone x="29.884259" y="236.101852" angle="269.34522"/>
+                </key>
+            </timeline>
+            <timeline id="1" obj="1" name="bone_001" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="259.211134" y="-10.222972" angle="64.009935"/>
+                </key>
+                <key id="1" time="533" spin="-1">
+                    <bone x="241.434517" y="-10.426133" angle="64.009935"/>
+                </key>
+                <key id="2" time="749" spin="0">
+                    <bone x="253.285595" y="-10.290692" angle="26.737409"/>
+                </key>
+                <key id="3" time="1000">
+                    <bone x="253.285595" y="-10.290692" angle="26.737409"/>
+                </key>
+            </timeline>
+            <timeline id="2" obj="2" name="bone_002" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="264.85674" y="-44.982154" angle="66.36173"/>
+                </key>
+                <key id="1" time="533" spin="-1">
+                    <bone x="247.080123" y="-45.185315" angle="66.36173"/>
+                </key>
+                <key id="2" time="749" spin="0">
+                    <bone x="258.931201" y="-45.049874" angle="35.994582"/>
+                </key>
+                <key id="3" time="1000">
+                    <bone x="258.931201" y="-45.049874" angle="35.994582"/>
+                </key>
+            </timeline>
+            <timeline id="3" obj="3" name="bone_003" object_type="bone">
+                <key id="0" spin="-1">
+                    <bone x="22.584239" y="24.009657" angle="329.853113"/>
+                </key>
+                <key id="1" time="533">
+                    <bone x="22.584239" y="24.009657" angle="303.074656"/>
+                </key>
+                <key id="2" time="749" spin="0">
+                    <bone x="22.584239" y="24.009657" angle="121.586112"/>
+                </key>
+                <key id="3" time="1000" spin="-1">
+                    <bone x="22.584239" y="24.009657" angle="121.586112"/>
+                </key>
+            </timeline>
+            <timeline id="4" obj="4" name="bone_004" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="95.10425" y="-0.282208" angle="2.31235"/>
+                </key>
+                <key id="1" time="533" spin="0">
+                    <bone x="95.10425" y="-0.282208" angle="2.31235"/>
+                </key>
+                <key id="2" time="749" spin="0">
+                    <bone x="95.10425" y="-0.282208" angle="2.31235"/>
+                </key>
+                <key id="3" time="1000" spin="0">
+                    <bone x="95.10425" y="-0.282208" angle="2.31235"/>
+                </key>
+            </timeline>
+            <timeline id="5" obj="5" name="bone_005" object_type="bone">
+                <key id="0" spin="-1">
+                    <bone x="22.794884" y="-36.091067" angle="326.588947"/>
+                </key>
+                <key id="1" time="533">
+                    <bone x="22.794884" y="-36.091067" angle="297.957696"/>
+                </key>
+                <key id="2" time="749" spin="0">
+                    <bone x="22.794884" y="-36.091067" angle="117.778854"/>
+                </key>
+                <key id="3" time="1000" spin="-1">
+                    <bone x="22.794884" y="-36.091067" angle="117.778854"/>
+                </key>
+            </timeline>
+            <timeline id="6" obj="6" name="bone_006" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="112.141193" y="2.44651" angle="14.838495"/>
+                </key>
+                <key id="1" time="533" spin="0">
+                    <bone x="112.141193" y="2.44651" angle="14.838495"/>
+                </key>
+                <key id="2" time="749" spin="0">
+                    <bone x="112.141193" y="2.44651" angle="14.838495"/>
+                </key>
+                <key id="3" time="1000" spin="0">
+                    <bone x="112.141193" y="2.44651" angle="14.838495"/>
+                </key>
+            </timeline>
+            <timeline id="7" obj="7" name="bone_007" object_type="bone">
+                <key id="0" spin="-1">
+                    <bone x="-19.917067" y="-7.370947" angle="166.094505"/>
+                </key>
+                <key id="1" time="533">
+                    <bone x="-19.917067" y="-7.370947" angle="145.582656"/>
+                </key>
+                <key id="2" time="749" spin="0">
+                    <bone x="-19.917067" y="-7.370947" angle="159.257222"/>
+                </key>
+                <key id="3" time="1000">
+                    <bone x="-19.917067" y="-7.370947" angle="159.257222"/>
+                </key>
+            </timeline>
+            <timeline id="8" name="BACKFOOT_000">
+                <key id="0" spin="0">
+                    <object folder="0" file="7" x="-15.333038" y="11.499778" angle="29.167613"/>
+                </key>
+                <key id="1" time="533" spin="0">
+                    <object folder="0" file="7" x="-15.333038" y="11.499778" angle="29.167613"/>
+                </key>
+                <key id="2" time="749" spin="0">
+                    <object folder="0" file="7" x="-15.333038" y="11.499778" angle="29.167613"/>
+                </key>
+                <key id="3" time="1000" spin="0">
+                    <object folder="0" file="7" x="-15.333038" y="11.499778" angle="29.167613"/>
+                </key>
+            </timeline>
+            <timeline id="9" name="BACKARM_000">
+                <key id="0" spin="0">
+                    <object folder="0" file="3" x="-3.104293" y="-4.797544" angle="84.006002"/>
+                </key>
+                <key id="1" time="533" spin="0">
+                    <object folder="0" file="3" x="-3.104293" y="-4.797544" angle="84.006002"/>
+                </key>
+                <key id="2" time="749" spin="0">
+                    <object folder="0" file="3" x="-3.104293" y="-4.797544" angle="84.006002"/>
+                </key>
+                <key id="3" time="1000" spin="0">
+                    <object folder="0" file="3" x="-3.104293" y="-4.797544" angle="84.006002"/>
+                </key>
+            </timeline>
+            <timeline id="10" name="BACKHAND_000">
+                <key id="0" spin="0">
+                    <object folder="0" file="4" x="1.690802" y="-4.865368" angle="69.073507"/>
+                </key>
+                <key id="1" time="533" spin="0">
+                    <object folder="0" file="4" x="1.690802" y="-4.865368" angle="69.073507"/>
+                </key>
+                <key id="2" time="749" spin="0">
+                    <object folder="0" file="4" x="1.690802" y="-4.865368" angle="69.073507"/>
+                </key>
+                <key id="3" time="1000" spin="0">
+                    <object folder="0" file="4" x="1.690802" y="-4.865368" angle="69.073507"/>
+                </key>
+            </timeline>
+            <timeline id="11" name="TORSO_000">
+                <key id="0" spin="0">
+                    <object folder="0" file="0" x="258.848402" y="-22.757698" angle="90.65478"/>
+                </key>
+                <key id="1" time="533" spin="0">
+                    <object folder="0" file="0" x="258.848402" y="-22.757698" angle="90.65478"/>
+                </key>
+                <key id="2" time="749" spin="0">
+                    <object folder="0" file="0" x="258.848402" y="-22.757698" angle="90.65478"/>
+                </key>
+                <key id="3" time="1000" spin="0">
+                    <object folder="0" file="0" x="258.848402" y="-22.757698" angle="90.65478"/>
+                </key>
+            </timeline>
+            <timeline id="12" name="HEAD_000">
+                <key id="0" spin="0">
+                    <object folder="0" file="1" x="-2.279806" y="-25.652832" angle="284.361415"/>
+                </key>
+                <key id="1" time="533" spin="0">
+                    <object folder="0" file="1" x="-2.279806" y="-25.652832" angle="284.361415"/>
+                </key>
+                <key id="2" time="749" spin="0">
+                    <object folder="0" file="1" x="-2.279806" y="-25.652832" angle="284.361415"/>
+                </key>
+                <key id="3" time="1000" spin="0">
+                    <object folder="0" file="1" x="-2.279806" y="-25.652832" angle="284.361415"/>
+                </key>
+            </timeline>
+            <timeline id="13" name="ARM_000">
+                <key id="0" spin="0">
+                    <object folder="0" file="2" x="-6.846435" y="3.508561" angle="84.667841"/>
+                </key>
+                <key id="1" time="533" spin="0">
+                    <object folder="0" file="2" x="-6.846435" y="3.508561" angle="84.667841"/>
+                </key>
+                <key id="2" time="749" spin="0">
+                    <object folder="0" file="2" x="-6.846435" y="3.508561" angle="84.667841"/>
+                </key>
+                <key id="3" time="1000" spin="0">
+                    <object folder="0" file="2" x="-6.846435" y="3.508561" angle="84.667841"/>
+                </key>
+            </timeline>
+            <timeline id="14" name="HAND_000">
+                <key id="0" spin="0">
+                    <object folder="0" file="5" x="0.492596" y="1.340957" angle="63.283056"/>
+                </key>
+                <key id="1" time="533" spin="0">
+                    <object folder="0" file="5" x="0.492596" y="1.340957" angle="63.283056"/>
+                </key>
+                <key id="2" time="749" spin="0">
+                    <object folder="0" file="5" x="0.492596" y="1.340957" angle="63.283056"/>
+                </key>
+                <key id="3" time="1000" spin="0">
+                    <object folder="0" file="5" x="0.492596" y="1.340957" angle="63.283056"/>
+                </key>
+            </timeline>
+            <timeline id="15" name="FOOT_000">
+                <key id="0" spin="0">
+                    <object folder="0" file="6" x="-27.100959" y="-0.477915" angle="34.824489"/>
+                </key>
+                <key id="1" time="533" spin="0">
+                    <object folder="0" file="6" x="-27.100959" y="-0.477915" angle="34.824489"/>
+                </key>
+                <key id="2" time="749" spin="0">
+                    <object folder="0" file="6" x="-27.100959" y="-0.477915" angle="34.824489"/>
+                </key>
+                <key id="3" time="1000" spin="0">
+                    <object folder="0" file="6" x="-27.100959" y="-0.477915" angle="34.824489"/>
+                </key>
+            </timeline>
+        </animation>
+    </entity>
+</spriter_data>

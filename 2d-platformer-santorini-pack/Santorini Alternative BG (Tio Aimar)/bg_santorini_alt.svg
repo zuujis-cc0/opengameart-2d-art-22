@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 19.2.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 1280 720" style="enable-background:new 0 0 1280 720;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#90D7EA;}
+	.st1{fill:url(#SVGID_1_);}
+	.st2{fill:#A9DDE4;}
+	.st3{fill:#1E657C;}
+	.st4{fill:url(#SVGID_2_);}
+	.st5{fill:#028CA4;}
+	.st6{fill:#FFFFFF;}
+	.st7{fill:#9E6741;}
+</style>
+<rect class="st0" width="1280" height="352"/>
+<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="640" y1="720" x2="640" y2="352">
+	<stop  offset="0" style="stop-color:#51C6DA"/>
+	<stop  offset="1" style="stop-color:#028CA4"/>
+</linearGradient>
+<rect y="352" class="st1" width="1280" height="368"/>
+<path class="st2" d="M600,640L600,640c-4.4,0-8-3.6-8-8l0,0c0-4.4,3.6-8,8-8l0,0c4.4,0,8,3.6,8,8l0,0C608,636.4,604.4,640,600,640z"
+	/>
+<g id="sky">
+</g>
+<g id="mountains">
+	<path class="st3" d="M576,352h608l-4.2-2.1c-18.4-9.2-38.4-14.9-58.8-16.8l0,0c-17.9-4.1-35-11-50.7-20.5h0c-9.4-5.7-48-8.7-59-8.7
+		H827.1c-18,0-35.8,2.6-53.1,7.6l0,0c-18.9,5.6-38.5,8.4-58.2,8.4h0c-14.7,0-29.3,2.7-43.1,8l0,0c-21.7,8.3-44.2,14.6-67.2,18.7
+		L576,352z"/>
+	<path class="st3" d="M203.8,304L203.8,304c-7.6,0-14.8,3-20.2,8.4h0c-4.9,4.9-11.5,7.6-18.4,7.6h0c-13.9,0-27.7,3.2-40.2,9.5h0
+		c-8.6,4.3-16.5,10-23.3,16.8L96,352h320l0,0c-10.2-10.2-24.1-16-38.6-16h-0.2c-5.9,0-11.6-2.3-15.7-6.5l0,0
+		c-6.2-6.2-14.1-10.4-22.6-12.1h0C294.4,308.5,249.2,304,203.8,304z"/>
+</g>
+<linearGradient id="SVGID_2_" gradientUnits="userSpaceOnUse" x1="640" y1="720" x2="640" y2="464">
+	<stop  offset="0" style="stop-color:#7E5F44"/>
+	<stop  offset="1" style="stop-color:#594431"/>
+</linearGradient>
+<path class="st4" d="M1280,528v128l0,0v32l0,0v32H0V528h95.3c10.7,0,20.9,4.2,28.5,11.8l8.4,8.4c7.6,7.6,17.8,11.8,28.5,11.8h0
+	c9.8,0,19.2,3.9,26.1,10.8l10.3,10.3c6.9,6.9,16.3,10.8,26.1,10.8h0c10.7,0,20.9,4.2,28.5,11.8l8.4,8.4c7.6,7.6,17.8,11.8,28.5,11.8
+	h29.7c11.3,0,22.1,4.5,30.1,12.5l7.1,7.1c8,8,18.8,12.5,30.1,12.5h0c9.2,0,18,3.7,24.5,10.2l11.7,11.7c6.5,6.5,15.3,10.2,24.5,10.2
+	h74.8c14.7,0,28.7-5.7,39.2-16h0c10.5-10.3,24.6-16,39.2-16H640l22.3-22.3c6.2-6.2,14.6-9.7,23.3-9.7h0h4.7c8.8,0,17.1-3.5,23.3-9.7
+	l11-11c7.2-7.2,17.1-11.3,27.3-11.3l0,0c10.2,0,20.1-4.1,27.3-11.3L800,560h32l22.2-22.2c6.3-6.3,14.8-9.8,23.7-9.8H928l21.7-21.7
+	c6.6-6.6,15.6-10.3,24.9-10.3h2.8c9.3,0,18.3-3.7,24.9-10.3l0,0c13.9-13.9,32.7-21.7,52.3-21.7h82c30.3,0,59.4,12,80.9,33.5
+	l12.6,12.6c11.5,11.5,27,17.9,43.2,17.9H1280z"/>
+<circle class="st5" cx="56" cy="488" r="24"/>
+<g>
+	<circle class="st5" cx="616" cy="616" r="24"/>
+	<rect x="592" y="608" class="st6" width="48" height="48"/>
+</g>
+<g>
+	<polyline class="st7" points="896,480 912,464 928,480 896,480 	"/>
+	<rect x="896" y="480" class="st6" width="32" height="48"/>
+	<rect x="880" y="496" class="st6" width="32" height="32"/>
+</g>
+<g>
+	<circle class="st5" cx="816" cy="528" r="16"/>
+	<rect x="800" y="528" class="st6" width="32" height="32"/>
+</g>
+<g>
+	<polyline class="st7" points="320,576 304,560 288,576 320,576 	"/>
+	<rect x="288" y="576" class="st6" width="32" height="48"/>
+</g>
+<rect x="32" y="480" class="st6" width="48" height="48"/>
+<g>
+	<circle class="st5" cx="1112" cy="424" r="24"/>
+	<rect x="1088" y="416" class="st6" width="48" height="48"/>
+	<circle class="st5" cx="1088" cy="432" r="16"/>
+	<rect x="1072" y="432" class="st6" width="32" height="32"/>
+</g>
+<circle class="st5" cx="32" cy="496" r="16"/>
+<rect x="16" y="496" class="st6" width="32" height="32"/>
+<g>
+	<circle class="st5" cx="920" cy="632" r="24"/>
+	<rect x="896" y="624" class="st6" width="48" height="48"/>
+	<circle class="st5" cx="896" cy="640" r="16"/>
+	<rect x="880" y="640" class="st6" width="32" height="32"/>
+</g>
+<g>
+	<circle class="st5" cx="1056" cy="512" r="16"/>
+	<rect x="1040" y="512" class="st6" width="32" height="32"/>
+</g>
+<g>
+	<polyline class="st7" points="1104,560 1120,544 1136,560 1104,560 	"/>
+	<rect x="1104" y="560" class="st6" width="32" height="48"/>
+	<rect x="1088" y="576" class="st6" width="32" height="32"/>
+</g>
+<g>
+	<circle class="st5" cx="216" cy="632" r="24"/>
+	<rect x="192" y="624" class="st6" width="48" height="48"/>
+</g>
+<g>
+	<circle class="st5" cx="96" cy="576" r="16"/>
+	<rect x="80" y="576" class="st6" width="32" height="32"/>
+</g>
+<g>
+	<circle class="st5" cx="1248" cy="640" r="16"/>
+	<rect x="1232" y="640" class="st6" width="32" height="32"/>
+</g>
+<g id="hills_x5F_palms">
+</g>
+</svg>
